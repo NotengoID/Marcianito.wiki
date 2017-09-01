@@ -8,6 +8,6 @@ Innovación TI evaluó 7 candidatos, y en coordinación con el [usuario] se prio
 Se optó por elegir Mouseflow porque: su session replay permite visualizar en tiempo real las interacciones reales de los usuarios, su Heatmap, Form Analytics y Funnel son funcionalidades maduras.
 
 ## Consecuencias
-El [usuario] podrá encontrar y solucionar problemas de usabilidad que impiden a los cliente completar un objetivo en la página web, como finalizar una compra.
+El [usuario] podrá encontrar y solucionar problemas de usabilidad que impiden a los clientes completar un objetivo en la página web, como finalizar una compra.
 Los session replay reflejaran correctamente la interacción entre el cliente y la página web.
 Mouseflow cubre A/B Testing creando 1 versión adicional de la página web, por lo que será necesario un URL spliter.
