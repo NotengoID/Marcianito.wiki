@@ -1,5 +1,5 @@
 ## Heatmap 
-Un Heatmap (mapa de calor) nos permite visualizar cómo los usuarios interactúan  con una página web; esta interacción puede ser cuando el usuario hace click, mira, o hace scroll. En un mapa de calor podemos visualizar las zonas en la página web más calientes (con más interacción) y las más frías (con menor interacción). 
+Un Heatmap (mapa de calor) nos permite visualizar cómo los usuarios interactúan  con una página web, esta interacción puede ser cuando el usuario hace click, mira, o hace scroll. En un mapa de calor podemos visualizar las zonas en la página web calientes (con mayor interacción) y frías (con menor interacción). 
 
 ## Motivación
 Innovación TI evaluó 7 candidatos, y en coordinación con el [usuario] se priorizaron las funcionalidades: heatmap, session replay, surveys y A/B Testing. Los candidatos se evaluaron en una página web dinámica, se descartaron los candidatos con: un session replay que no representa las interacciones reales del usuario, survey y heatmap muy básicos.
