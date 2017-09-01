@@ -1,4 +1,4 @@
-# Elección de Heatmap (Mapa de calor)
+## Heatmap 
 Un Heatmap (mapa de calor) nos permite visualizar cómo los usuarios interactúan  con una página web; esta interacción puede ser cuando el usuario hace click, mira, o hace scroll. En un mapa de calor podemos visualizar las zonas en la página web más calientes (con más interacción) y las más frías (con menor interacción). 
 
 ## Motivación
